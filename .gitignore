@@ -1,0 +1,7 @@
+.dart_tool/
+build/
+*.db
+pubspec.lock
+backend/data/cache/
+BUILD-LOG.md
+docs/demo/frames/

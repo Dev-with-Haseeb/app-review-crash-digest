@@ -1,0 +1,5 @@
+analyzer:
+  exclude:
+    - vendor/**
+  language:
+    strict-casts: true

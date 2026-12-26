@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily App Digest — PulseFit (fictional demo app) — 2026-12-20</title></head>
+<body style="margin:0;padding:24px 12px;background:#EEF2F7;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+<div style="max-width:680px;margin:0 auto;background:#FFFFFF;border-radius:16px;overflow:hidden;box-shadow:0 4px 24px rgba(16,24,40,.10)">
+  <div style="background:linear-gradient(90deg,#0A5CB2,#034795);padding:26px 28px;color:#FFFFFF">
+    <div style="font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.85">Daily App Digest · 2026-12-20</div>
+    <div style="margin-top:6px;font-size:24px;font-weight:800;line-height:1.25">PulseFit (fictional demo app)</div>
+    <div style="margin-top:8px;font-size:15px;line-height:1.5;opacity:.95">Login crashes after the 4.2 update is the #1 issue — 7 reviews and 324 crash events point at it.</div>
+    <div style="margin-top:8px;font-size:12px;opacity:.8">Rule-based summary · Demo data</div>
+  </div>
+  <div style="padding:22px 28px">
+    <div style="margin-bottom:16px;padding:10px 12px;background:#FFFAEB;border:1px solid #FEDF89;border-radius:8px;font-size:12.5px;color:#93370D"><strong>Demo data:</strong> fictional app with invented reviews and crashes, built to show the system end to end. A client version reads your real store reviews and crash reports.</div>
+    <p style="margin:0 0 18px;font-size:14.5px;line-height:1.6;color:#344054">Analysed 52 reviews and 683 crash events for PulseFit (fictional demo app). 12 reviews and 489 crash events landed in the last day of the dataset. Average rating 2.6/5 (2.4 avg this week vs 3.5 before — dropping since the latest release). 10 issue groups found; 3 flagged urgent.</p>
+    <table role="presentation" width="100%" cellspacing="6" cellpadding="0"><tr>
+          <td style="padding:12px 8px;text-align:center;background:#F0F6FD;border-radius:10px">
+      <div style="font-size:22px;font-weight:800;color:#0A5CB2">12</div>
+      <div style="font-size:11px;color:#475467;text-transform:uppercase;letter-spacing:.05em">new reviews</div>
+    </td>
+          <td style="padding:12px 8px;text-align:center;background:#F0F6FD;border-radius:10px">
+      <div style="font-size:22px;font-weight:800;color:#0A5CB2">489</div>
+      <div style="font-size:11px;color:#475467;text-transform:uppercase;letter-spacing:.05em">new crash events</div>
+    </td>
+          <td style="padding:12px 8px;text-align:center;background:#F0F6FD;border-radius:10px">
+      <div style="font-size:22px;font-weight:800;color:#0A5CB2">2.6/5</div>
+      <div style="font-size:11px;color:#475467;text-transform:uppercase;letter-spacing:.05em">average rating</div>
+    </td>
+          <td style="padding:12px 8px;text-align:center;background:#F0F6FD;border-radius:10px">
+      <div style="font-size:22px;font-weight:800;color:#0A5CB2">3</div>
+      <div style="font-size:11px;color:#475467;text-transform:uppercase;letter-spacing:.05em">urgent flags</div>
+    </td>
+    </tr></table>
+    <div style="margin:6px 0 0;font-size:12.5px;color:#667085">Rating trend: 2.4 avg this week vs 3.5 before — dropping since the latest release · 52 reviews and 683 crash events analysed in total.</div>
+    <div style="margin:4px 0 0;font-size:12.5px;color:#667085">Rating distribution: 1/5: 12 · 2/5: 14 · 3/5: 13 · 4/5: 8 · 5/5: 5</div>
+
+        <div style="margin-top:20px;padding:14px 16px;background:#FEF3F2;border:1px solid #FECDCA;border-radius:10px">
+      <div style="font-size:13px;font-weight:800;color:#B42318;text-transform:uppercase;letter-spacing:.05em">⚠ Needs attention today</div>
+      <div style="margin-top:6px;font-size:13.5px;color:#7A271A">Login crashes after the 4.2 update — 7 reviews, 324 crash events. Fix before the next release.</div><div style="margin-top:6px;font-size:13.5px;color:#7A271A">Sync losing or duplicating user data — 7 reviews, 132 crash events. Fix before the next release.</div><div style="margin-top:6px;font-size:13.5px;color:#7A271A">Premium subscription not recognised — 5 reviews, 39 crash events. Fix before the next release.</div>
+    </div>
+
+    <h2 style="margin:26px 0 4px;font-size:17px;color:#101828">Top issues to fix first</h2>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+          <tr>
+      <td style="padding:14px 16px;border-bottom:1px solid #EAECF0;vertical-align:top">
+        <div style="font-size:15px;font-weight:700;color:#101828">
+          1. Login crashes after the 4.2 update
+          <span style="display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#B423181A;color:#B42318;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em">critical</span>
+        </div>
+        <div style="margin-top:4px;font-size:13px;color:#475467">
+          7 reviews · 324 crash events
+          · android + ios · since v4.2.0
+        </div>
+        <div style="margin-top:8px;padding:10px 12px;background:#F8FAFC;border-left:3px solid #0A5CB2;border-radius:6px;font-size:13px;color:#344054;font-style:italic">&quot;Updated yesterday and now the app crashes every time I tap Login. Pixel 8, Android 15. Was fine before 4.2.&quot; — Marcus T., 1/5</div>
+        <div style="margin-top:8px;font-size:13px;color:#101828"><strong>Fix:</strong> Hotfix AuthRepository.signIn null check; add a login smoke test to the release checklist.</div>
+      </td>
+    </tr>    <tr>
+      <td style="padding:14px 16px;border-bottom:1px solid #EAECF0;vertical-align:top">
+        <div style="font-size:15px;font-weight:700;color:#101828">
+          2. Sync losing or duplicating user data
+          <span style="display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#B423181A;color:#B42318;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em">critical</span>
+        </div>
+        <div style="margin-top:4px;font-size:13px;color:#475467">
+          7 reviews · 132 crash events
+          · android + ios · since v4.1.3
+        </div>
+        <div style="margin-top:8px;padding:10px 12px;background:#F8FAFC;border-left:3px solid #0A5CB2;border-radius:6px;font-size:13px;color:#344054;font-style:italic">&quot;Synced this morning and 6 months of workout history disappeared. This is unacceptable for a paid app.&quot; — Jordan L., 1/5</div>
+        <div style="margin-top:8px;font-size:13px;color:#101828"><strong>Fix:</strong> Audit SyncEngine.merge conflict handling; never overwrite local history on a failed merge. Add a pre-sync backup snapshot.</div>
+      </td>
+    </tr>    <tr>
+      <td style="padding:14px 16px;border-bottom:1px solid #EAECF0;vertical-align:top">
+        <div style="font-size:15px;font-weight:700;color:#101828">
+          3. Premium subscription not recognised
+          <span style="display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#B423181A;color:#B42318;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em">critical</span>
+        </div>
+        <div style="margin-top:4px;font-size:13px;color:#475467">
+          5 reviews · 39 crash events
+          · android + ios · since v4.1.2
+        </div>
+        <div style="margin-top:8px;padding:10px 12px;background:#F8FAFC;border-left:3px solid #0A5CB2;border-radius:6px;font-size:13px;color:#344054;font-style:italic">&quot;Subscribed to Premium, money taken, app still shows paywall. Restore purchases does nothing.&quot; — Laura B., 1/5</div>
+        <div style="margin-top:8px;font-size:13px;color:#101828"><strong>Fix:</strong> Fix restore-purchases flow and entitlement check; show a clear &quot;restore&quot; state instead of spinning.</div>
+      </td>
+    </tr>
+    </table>
+
+        <h2 style="margin:26px 0 4px;font-size:17px;color:#101828">Also on the radar</h2>
+    <table role="presentation" width="100%" cellspacing="0" cellpadding="0">
+          <tr>
+      <td style="padding:14px 16px;border-bottom:1px solid #EAECF0;vertical-align:top">
+        <div style="font-size:15px;font-weight:700;color:#101828">
+          4. Crashes during workout recording
+          <span style="display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#B547081A;color:#B54708;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em">medium</span>
+        </div>
+        <div style="margin-top:4px;font-size:13px;color:#475467">
+          2 reviews · 36 crash events
+          · android + ios · since v4.2.0
+        </div>
+        <div style="margin-top:8px;padding:10px 12px;background:#F8FAFC;border-left:3px solid #0A5CB2;border-radius:6px;font-size:13px;color:#344054;font-style:italic">&quot;Twice this week the app crashed mid-run and lost the session. GPS was on.&quot; — Zoe H., 2/5</div>
+        <div style="margin-top:8px;font-size:13px;color:#101828"><strong>Fix:</strong> Guard SessionRecorder pause/resume; persist in-progress workout so a crash never loses the session.</div>
+      </td>
+    </tr>    <tr>
+      <td style="padding:14px 16px;border-bottom:1px solid #EAECF0;vertical-align:top">
+        <div style="font-size:15px;font-weight:700;color:#101828">
+          5. Excessive battery drain
+          <span style="display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#B547081A;color:#B54708;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em">medium</span>
+        </div>
+        <div style="margin-top:4px;font-size:13px;color:#475467">
+          4 reviews
+          · android + ios · since v4.1.3
+        </div>
+        <div style="margin-top:8px;padding:10px 12px;background:#F8FAFC;border-left:3px solid #0A5CB2;border-radius:6px;font-size:13px;color:#344054;font-style:italic">&quot;App used 38% battery yesterday in background. Phone hot in my pocket. Uninstalled until fixed.&quot; — Victor H., 1/5</div>
+        <div style="margin-top:8px;font-size:13px;color:#101828"><strong>Fix:</strong> Profile background work: likely GPS or sync polling. Add battery regression check on a mid-range Android device.</div>
+      </td>
+    </tr>    <tr>
+      <td style="padding:14px 16px;border-bottom:1px solid #EAECF0;vertical-align:top">
+        <div style="font-size:15px;font-weight:700;color:#101828">
+          6. Watch / health-platform sync gaps
+          <span style="display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#B547081A;color:#B54708;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em">medium</span>
+        </div>
+        <div style="margin-top:4px;font-size:13px;color:#475467">
+          4 reviews · 25 crash events
+          · android + ios · since v4.1.3
+        </div>
+        <div style="margin-top:8px;padding:10px 12px;background:#F8FAFC;border-left:3px solid #0A5CB2;border-radius:6px;font-size:13px;color:#344054;font-style:italic">&quot;Apple Watch workouts appear hours later or not at all. Restarting both sometimes helps.&quot; — Liam C., 2/5</div>
+        <div style="margin-top:8px;font-size:13px;color:#101828"><strong>Fix:</strong> Make watch sync idempotent and surface sync status in-app instead of failing silently.</div>
+      </td>
+    </tr>    <tr>
+      <td style="padding:14px 16px;border-bottom:1px solid #EAECF0;vertical-align:top">
+        <div style="font-size:15px;font-weight:700;color:#101828">
+          7. Slow startup and laggy lists/charts
+          <span style="display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#B547081A;color:#B54708;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em">medium</span>
+        </div>
+        <div style="margin-top:4px;font-size:13px;color:#475467">
+          4 reviews · 31 crash events
+          · android + ios · since v4.1.2
+        </div>
+        <div style="margin-top:8px;padding:10px 12px;background:#F8FAFC;border-left:3px solid #0A5CB2;border-radius:6px;font-size:13px;color:#344054;font-style:italic">&quot;Takes 8-10 seconds to show home screen on a fast phone. Splash screen forever.&quot; — Ivy Z., 3/5</div>
+        <div style="margin-top:8px;font-size:13px;color:#101828"><strong>Fix:</strong> Profile cold start and history list rendering; lazy-load chart data.</div>
+      </td>
+    </tr>    <tr>
+      <td style="padding:14px 16px;border-bottom:1px solid #EAECF0;vertical-align:top">
+        <div style="font-size:15px;font-weight:700;color:#101828">
+          8. Workout reminders not arriving (or arriving wrong)
+          <span style="display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#027A481A;color:#027A48;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em">low</span>
+        </div>
+        <div style="margin-top:4px;font-size:13px;color:#475467">
+          4 reviews
+          · android + ios · since v4.1.3
+        </div>
+        <div style="margin-top:8px;padding:10px 12px;background:#F8FAFC;border-left:3px solid #0A5CB2;border-radius:6px;font-size:13px;color:#344054;font-style:italic">&quot;Reminders worked for a year, stopped after 4.1. Power settings unchanged. Missed 3 workouts.&quot; — Leo M., 3/5</div>
+        <div style="margin-top:8px;font-size:13px;color:#101828"><strong>Fix:</strong> Check Android 15 notification permission + exact-alarm handling; verify reminder timezone conversion.</div>
+      </td>
+    </tr>    <tr>
+      <td style="padding:14px 16px;border-bottom:1px solid #EAECF0;vertical-align:top">
+        <div style="font-size:15px;font-weight:700;color:#101828">
+          9. UI polish: dark mode, widget, language
+          <span style="display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#027A481A;color:#027A48;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em">low</span>
+        </div>
+        <div style="margin-top:4px;font-size:13px;color:#475467">
+          4 reviews · 7 crash events
+          · android + ios · since v4.1.2
+        </div>
+        <div style="margin-top:8px;padding:10px 12px;background:#F8FAFC;border-left:3px solid #0A5CB2;border-radius:6px;font-size:13px;color:#344054;font-style:italic">&quot;App switched to German after update, settings show English. Half the UI untranslated.&quot; — Petra S., 2/5</div>
+        <div style="margin-top:8px;font-size:13px;color:#101828"><strong>Fix:</strong> Batch small fixes: widget refresh, theme contrast outdoors, locale fallback.</div>
+      </td>
+    </tr>    <tr>
+      <td style="padding:14px 16px;border-bottom:1px solid #EAECF0;vertical-align:top">
+        <div style="font-size:15px;font-weight:700;color:#101828">
+          10. Feature requests from happy users
+          <span style="display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#027A481A;color:#027A48;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em">low</span>
+        </div>
+        <div style="margin-top:4px;font-size:13px;color:#475467">
+          4 reviews
+          · android + ios · since v4.1.2
+        </div>
+        <div style="margin-top:8px;padding:10px 12px;background:#F8FAFC;border-left:3px solid #0A5CB2;border-radius:6px;font-size:13px;color:#344054;font-style:italic">&quot;GPS accurate, exports clean CSV. Wish it had rowing machine support.&quot; — Kate M., 4/5</div>
+        <div style="margin-top:8px;font-size:13px;color:#101828"><strong>Fix:</strong> Interval timers and PDF export are the two asks from paying users — good premium candidates.</div>
+      </td>
+    </tr>
+    </table>
+
+    <h2 style="margin:26px 0 8px;font-size:17px;color:#101828">Suggested fix order</h2>
+    <ol style="margin:0;padding-left:20px;font-size:14px;line-height:1.9;color:#344054">
+      <li>Login crashes after the 4.2 update</li><li>Sync losing or duplicating user data</li><li>Premium subscription not recognised</li><li>Crashes during workout recording</li><li>Excessive battery drain</li>
+    </ol>
+
+    <div style="margin-top:28px;padding-top:16px;border-top:1px solid #EAECF0;font-size:12px;color:#98A2B3;line-height:1.6">
+      Generated by App Review &amp; Crash Digest — custom Dart backend · Rule-based summary.
+      Built by Haseeb Ahmed (Flutter developer, Rawalpindi UTC+5) with AI assistance.
+      Want this running on your app's real reviews? Reply and ask for the paid-trial version.
+    </div>
+  </div>
+</div>
+</body></html>
